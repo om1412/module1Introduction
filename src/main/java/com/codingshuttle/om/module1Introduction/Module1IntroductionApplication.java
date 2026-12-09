@@ -39,5 +39,6 @@ public class Module1IntroductionApplication  implements CommandLineRunner {
 			System.out.println(notificationService.getKey());
 			notificationService.getValue().send("Hello");
 		}
+		System.out.println("Process Completed");
 	}
 }
